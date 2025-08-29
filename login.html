@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+</head>
+<body class="bg-[url('https://img.freepik.com/premium-vector/bank-login-concept-illustration_86047-724.jpg?w=2000')] bg-cover bg-no-repeat">
+     <nav class="sticky top-0 z-50 bg-blue-600 border-blue-200 dark:bg-blue-600 h-[70px] rounded">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="" class="flex items-center space-x-3 rtl:space-x-reverse" style="text-decoration: none;">
+      <img src="https://static.vecteezy.com/system/resources/previews/000/593/729/original/vector-bank-building-icon-isolated-on-white-background.jpg" class="h-8" alt="Flowbite Logo" />
+      <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">FS Bank</span>
+  </a>
+ <div class="flex md:order-2 space-x-3 rtl:space-x-reverse " >
+      <a href="./index.html" class="text-white text-decoration-none">Home</a>
+      <a href="./index.html#contact" class="text-white text-decoration-none">Contact</a>
+
+  </div>
+
+  </div>
+</nav> 
+    <div class=" mx-auto mt-20 block max-w-sm p-6 bg-white rounded-lg shadow-lg hover:bg-gray-100 dark:bg-white dark:hover:bg-gray-200">
+        <div class="flex justify-center">
+        <img src="https://static.vecteezy.com/system/resources/previews/000/593/729/original/vector-bank-building-icon-isolated-on-white-background.jpg"  alt="" class="w-30">
+
+        </div>
+                    <h6 class="text-center">Login to get started</h6>
+
+        <div class=" d-flex flex-column p-4" style="padding-top: 50px;">
+
+<div class="input-group mb-2">
+  <span class="input-group-text">
+    <i class="fa-solid fa-file-invoice-dollar"></i>
+  </span>
+  <input type="text" id="acnumber" class="form-control" placeholder="Enter Ac Number">
+</div>
+        
+<div class="input-group mb-2">
+  <span class="input-group-text">
+<i class="fa-solid fa-lock"></i>
+  </span>
+  <input type="password" id="userpass" class="form-control" placeholder="Enter password">
+</div>
+<div class="flex items-start mb-2">
+    <div class="flex items-center h-5">
+      <input id="remember" type="checkbox" value="" class="w-4 h-4 border border-gray-300 rounded-sm bg-gray-50 focus:ring-3 focus:ring-blue-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800" required />
+    </div>
+    <label for="remember" class="ms-2 text-sm font-medium text-gray-900 dark:text-gray-900">Remember me</label>
+  </div>
+    <button type="button" onclick="Login()" class=" rounded text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Login</button>
+    <h6 class="text-center p-3">Forgot password?<a href="">Click</a></h6>
+</div>
+
+
+    
+    <script>
+
+        function Login(){
+            
+            let acnumber=document.getElementById('acnumber').value
+            let password=userpass.value
+            
+           if(acnumber==""||password==""){
+    alert('Please fill the form')
+    }
+    else{
+                   let searchdata=JSON.parse(localStorage.getItem('userdata'))
+        if(acnumber==searchdata.acnumber)
+    {
+        if(password==searchdata.password){
+            alert('Login Successfull')
+            window.location.href='transaction.html'
+        }
+        else{
+            alert('Incorrest Password')
+        }
+    }else{
+        alert('Invalid User')
+    }
+      
+
+    }
+
+        
+ 
+ }
+       
+        
+        
+        
+       
+
+        
+    </script>
+
+            
+    
+</body>
+</html>
